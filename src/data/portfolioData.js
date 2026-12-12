@@ -308,7 +308,8 @@ export const profile = {
     "AI Engineer",
   ],
   tagline:
-  "I build full-stack web applications, AI-powered systems, and real-time solutions using React.js, Node.js, MongoDB, WebSockets, Socket.io, and LangChain.",
+  
+  "I build RAG-powered AI systems, OCR pipelines, and real-time full-stack applications with Node.js, TypeScript, React, PostgreSQL, and MongoDB.",
   location: "Lakhisarai, Bihar, India (Open to Relocation)",
   email: "sunnyraj01000@gmail.com",
   github: "https://github.com/sunny-raj-sah",
@@ -356,41 +357,87 @@ export const education = [
   // },
 ];
 
+// export const experience = [
+//   {
+//   company: "neoG Camp",
+//   role: "Full Stack Developer Trainee",
+//   period: "Apr 2026 — Present",
+//   location: "Remote",
+//   points: [
+//     "Building full-stack applications using React.js, JavaScript, Node.js, Express.js, and MongoDB through hands-on projects.",
+//     "Implementing REST APIs, JWT authentication, database integration, and real-time communication using Socket.IO.",
+//     "Improving application functionality, responsive UI, and code quality by incorporating mentor feedback and debugging issues.",
+//     "Strengthening problem-solving and software engineering skills through practical coding and technical interview preparation.",
+//   ],
+//   hash: "neog001",
+// },
+//   {
+//     company: "Dumroo.ai",
+//     role: "Software Development Intern",
+//     period: "Dec 2025 — Apr 2026",
+//     location: "Remote",
+//     points: [
+//       "Developed application features using React.js, TypeScript, and modern JavaScript with reusable components and frontend-backend integration.",
+//       "Worked on AI-powered functionality involving Retrieval-Augmented Generation (RAG) and LLM-based workflows.",
+//       "Contributed to feature development, debugging, API integration, and improving application workflows.",
+//     ],
+//     hash: "dum002",
+//   },
+//   {
+//     company: "Tech Mahindra COE",
+//     role: "Software Development Trainee",
+//     period: "Jan 2025 — Apr 2025",
+//     location: "COE Center, GIET University",
+//     points: [
+//       "Completed hands-on software development training covering Java, Spring Boot, React.js, REST APIs, SQL, and application development.",
+//       "Built full-stack applications while strengthening OOP, backend development, database, and frontend engineering fundamentals.",
+//       "Practiced REST API development, API testing with Postman, SQL operations, and frontend-backend integration.",
+//     ],
+//     hash: "tm003",
+//   },
+//   {
+//     company: "Edu-versity",
+//     role: "Web Development Intern",
+//     period: "Apr 2023 — Jun 2023",
+//     location: "Remote",
+//     points: [
+//       "Developed responsive web interfaces using HTML, CSS, JavaScript, and React.js.",
+//       "Worked on API integration, reusable UI components, and frontend application workflows.",
+//     ],
+//     hash: "edu004",
+//   },
+// ];
 export const experience = [
   {
-  company: "neoG Camp",
-  role: "Full Stack Developer Trainee",
-  period: "Apr 2026 — Present",
+  company: "Dumroo.ai",
+  role: "Software Development Intern",
+  period: "Dec 2025 — Apr 2026",
   location: "Remote",
   points: [
-    "Building full-stack applications using React.js, JavaScript, Node.js, Express.js, and MongoDB through hands-on projects.",
-    "Implementing REST APIs, JWT authentication, database integration, and real-time communication using Socket.IO.",
-    "Improving application functionality, responsive UI, and code quality by incorporating mentor feedback and debugging issues.",
-    "Strengthening problem-solving and software engineering skills through practical coding and technical interview preparation.",
+    "Built a PDF-grounded RAG pipeline in Node.js and Express that ingests uploaded textbooks (Multer), extracts text (pdf-parse), chunks and embeds it with the OpenAI API, and answers questions strictly from retrieved book content with page-level source references.",
+    "Developed an OCR and image-extraction workflow: rendered PDF pages to images (pdf-poppler, pdf2pic), processed them with Sharp, and ran Tesseract.js OCR to extract text from scanned pages and to capture diagrams and figures for linking to the related text.",
+    "Integrated the RAG and OCR services with the React.js and TypeScript frontend through REST APIs, supporting document upload, processing and question answering.",
   ],
-  hash: "neog001",
+  hash: "dum002",
 },
   {
-    company: "Dumroo.ai",
-    role: "Software Development Intern",
-    period: "Dec 2025 — Apr 2026",
+    company: "neoG Camp",
+    role: "Full Stack Developer Trainee (Training Program)",
+    period: "Apr 2026 — Present",
     location: "Remote",
     points: [
-      "Developed application features using React.js, TypeScript, and modern JavaScript with reusable components and frontend-backend integration.",
-      "Worked on AI-powered functionality involving Retrieval-Augmented Generation (RAG) and LLM-based workflows.",
-      "Contributed to feature development, debugging, API integration, and improving application workflows.",
+      "Built MERN applications including a CRM, task manager, photo platform with Google OAuth, e-commerce store and real-time chat, with JWT authentication, REST APIs and Socket.IO real-time features, reviewed by mentors for code quality.",
+      "Practicing DSA and technical interview preparation alongside project work.",
     ],
-    hash: "dum002",
+    hash: "neog001",
   },
   {
     company: "Tech Mahindra COE",
-    role: "Software Development Trainee",
+    role: "Software Development Trainee (Training Program)",
     period: "Jan 2025 — Apr 2025",
     location: "COE Center, GIET University",
     points: [
-      "Completed hands-on software development training covering Java, Spring Boot, React.js, REST APIs, SQL, and application development.",
-      "Built full-stack applications while strengthening OOP, backend development, database, and frontend engineering fundamentals.",
-      "Practiced REST API development, API testing with Postman, SQL operations, and frontend-backend integration.",
+      "Trained in Java, Spring Boot, React.js, REST APIs and SQL; built a full-stack application  with API testing in Postman.",
     ],
     hash: "tm003",
   },
@@ -400,8 +447,7 @@ export const experience = [
     period: "Apr 2023 — Jun 2023",
     location: "Remote",
     points: [
-      "Developed responsive web interfaces using HTML, CSS, JavaScript, and React.js.",
-      "Worked on API integration, reusable UI components, and frontend application workflows.",
+      "Built responsive React.js interfaces with reusable components and API integration.",
     ],
     hash: "edu004",
   },
@@ -411,6 +457,7 @@ export const skills = {
   languages: [
     "JavaScript",
     // "Java",
+     "TypeScript",
     "C++",
     // "Golang",
     "SQL",
@@ -444,8 +491,9 @@ export const skills = {
     "Node.js",
     "Express.js",
     "REST APIs",
-    "JWT Authentication",
-    "WebSockets",
+  "JWT & RBAC",
+    "WebSockets / Socket.io",
+    "Prisma ORM",
   ],
 
   frontend: [
@@ -458,16 +506,12 @@ export const skills = {
 
   databases: [
     "MongoDB",
+    "PostgreSQL",
     "MySQL",
-    "SQL",
+  
   ],
 
-  ai: [
-    "LangChain",
-    "RAG",
-    "Embeddings",
-    "LLM APIs",
-  ],
+  ai:["RAG", "Embeddings", "OpenAI API", "Groq", "OCR (Tesseract.js)", "LangChain"],
 
   devops: [
     "Git",
